@@ -52,6 +52,8 @@ Section Order:
 
 ## [0.0.5] - 2026-07-07
 
+### Added
+
 - Support for Python 3.14
 
 ## [0.0.4] - 2026-06-07
