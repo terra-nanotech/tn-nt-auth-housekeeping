@@ -16,6 +16,19 @@
 
 Some housekeeping tasks for the Terra Nanotech Auth.
 
+______________________________________________________________________
+
+<!-- mdformat-toc start --slug=github --maxlevel=6 --minlevel=2 -->
+
+- [Requirements](#requirements)
+- [Changelog](#changelog)
+  - [0.0.5 - 2026-07-07](#005---2026-07-07)
+    - [Added](#added)
+
+<!-- mdformat-toc end -->
+
+______________________________________________________________________
+
 <!-- requirements:generated:start -->
 
 ## Requirements<a name="requirements"></a>
@@ -32,3 +45,17 @@ Some housekeeping tasks for the Terra Nanotech Auth.
 | [Alliance Auth](https://pypi.org/project/allianceauth/) | `>=5,<6`           |
 
 <!-- requirements:generated:end -->
+
+<!-- changelog:generated:start -->
+
+## Changelog<a name="changelog"></a>
+
+### [0.0.5](https://github.com/terra-nanotech/tn-nt-auth-housekeeping/compare/v0.0.4...v0.0.5) - 2026-07-07<a name="005---2026-07-07"></a>
+
+#### Added<a name="added"></a>
+
+- Support for Python 3.14
+
+See the [full changelog](https://github.com/terra-nanotech/tn-nt-auth-housekeeping/blob/master/CHANGELOG.md).
+
+<!-- changelog:generated:end -->
