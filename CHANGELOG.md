@@ -50,6 +50,10 @@ Section Order:
   - Remove any corporation that does not have any members
   - Remove any alliance that does not have any corporations
 
+### Removed
+
+- Support for Python 3.11
+
 ## [0.0.5] - 2026-07-07
 
 ### Added
