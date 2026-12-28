@@ -6,13 +6,15 @@ Unit tests for the providers in tnnt_housekeeping.providers.
 import logging
 from unittest.mock import Mock
 
+# Alliance Auth
+from allianceauth.utils.testing import NoSocketsTestCase
+
 # TN-NT Auth Housekeeping
 from tnnt_housekeeping import __title__
 from tnnt_housekeeping.providers import AppLogger
-from tnnt_housekeeping.tests import BaseTestCase
 
 
-class TestAppLogger(BaseTestCase):
+class TestAppLogger(NoSocketsTestCase):
     """
     Unit tests for the AppLogger class in tnnt_housekeeping.providers.
     """
