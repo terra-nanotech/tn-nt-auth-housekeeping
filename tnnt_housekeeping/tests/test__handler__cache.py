@@ -8,12 +8,14 @@ from unittest.mock import patch
 # Django
 from django.utils.timezone import now
 
+# Alliance Auth
+from allianceauth.utils.testing import NoSocketsTestCase
+
 # TN-NT Auth Housekeeping
 from tnnt_housekeeping.handler.cache import Cache
-from tnnt_housekeeping.tests import BaseTestCase
 
 
-class TestHandlerCache(BaseTestCase):
+class TestCache(NoSocketsTestCase):
     """
     Unit tests for the Cache handler in tnnt_housekeeping.handler.cache.
     """
